@@ -1,6 +1,6 @@
 # Library Versions
 
-### For libraries confirmed to work, I built the source with [Haxe 4.2.4](https://haxe.org/download/4.2.4), along with the following.
+### For libraries confirmed to work, I built the source with [Haxe 4.2.4](https://haxe.org/download/version/4.2.4), along with the following.
 
 
 - flixel: 4.10.0 - 5.2.2
