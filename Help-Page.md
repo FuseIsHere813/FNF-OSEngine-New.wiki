@@ -1,4 +1,14 @@
-# Compiling Errors
+# Library Versions
 
-- Q: I'm trying to compile, but I get an error about the initGL field having less visibility in FlxRuntimeShader.hx, what do I do?
-- A: Search for initGL in the specified file, and change the override function visibility from "private" to "public".
+For libraries confirmed to work, I built the source with [Haxe 4.2.4](https://haxe.org/download/4.2.4), along with the following.
+
+flixel: 4.10.0 - 5.2.2
+flixel-addons: 2.11.0
+flixel-tools: 1.5.1
+openfl: 9.1.0 - 9.2.0 (9.3.2 will NOT work)
+openfl-samples: 8.7.0
+lime-samples: 7.0.0
+lime: 7.9.0 - 8.0.2
+hscript: 2.4.0 - 2.5.0
+hxCodec: 2.5.1 - 2.6.1 (Further versions were not tested.)
+hxcpp: 4.2.1
