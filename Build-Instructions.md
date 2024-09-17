@@ -6,7 +6,7 @@
 
 3. Run these lines in a terminal/command prompt:
 
-'haxelib setup C:\HaxeToolKit'
+`haxelib setup C:\HaxeToolKit`
 `haxelib install lime 8.0.2`
 `haxelib install openfl 9.2.2`
 `haxelib install flixel 5.5.0`
