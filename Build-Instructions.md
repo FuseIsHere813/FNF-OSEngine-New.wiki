@@ -16,7 +16,7 @@
 `haxelib install hxCodec 2.5.1`
 `haxelib install hscript`
 `haxelib install hxcpp 4.2.1`
-`haxelib git linc_luajit https://github.com/superpowers04/linc_luajit`
+`haxelib git linc_luajit https://github.com/nebulazorua/linc_luajit`
 `haxelib git discord_rpc https://github.com/Aidan63/linc_discord-rpc`
 
 4. Make sure the setup for these are complete:
