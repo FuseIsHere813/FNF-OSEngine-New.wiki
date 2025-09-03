@@ -6,7 +6,7 @@ For compiling, see the [Build Instructions](https://github.com/FuseIsHere813/FNF
 ## Failed to compile? 
 See to ensure you have the stable [libraries](https://github.com/FuseIsHere813/FNF-OSEngine-New/wiki/Library-Versions), or report an issue about it.
 
-# This page in still a work in progress.
+## This page in still a work in progress.
 
 :trollface: 
 
