@@ -20,8 +20,8 @@
 `haxelib git discord_rpc https://github.com/Aidan63/linc_discord-rpc`
 
 4. Make sure the setup for these are complete:
-'haxelib run lime setup'
-'haxelib run lime setup flixel'
+`haxelib run lime setup`
+`haxelib run lime setup flixel`
 
 5. Run the build_x64 (or build_x32) batch file found in "art/" to ensure that everything is installed so that you can compile.
 
