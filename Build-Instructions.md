@@ -1,8 +1,8 @@
 ## For newcomers, here's what you need to do.
 
-1. Install [Haxe](https://haxe.org/download/version/4.2.5). (4.2.5 or greater)
+1. Install [Haxe 4.3.1](https://haxe.org/download/version/4.3.1).
 
-2. Install [Git-Scm](https://git-scm.com/download/).
+2. Install [Git-Scm](https://git-scm.com/download/)'s binary executable.
 
 3. Run these lines in a terminal/command prompt:
 
